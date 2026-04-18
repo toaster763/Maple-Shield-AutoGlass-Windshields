@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maple Shield AutoGlass & Windshield</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0b0b0c;
+    color: #e5e5e5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    padding: 20px 0;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    margin: 10px;
+    background: #b30000;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #444;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #111;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #1f1f1f;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.highlight {
+    color: #ff3b3b;
+}
+
+footer {
+    border-top: 1px solid #1a1a1a;
+    padding: 40px 0;
+    text-align: center;
+    color: #777;
+}
+
+.form input, .form textarea, .form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #111;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 6px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div><strong>Maple Shield</strong></div>
+<div>
+<a href="#">Services</a>
+<a href="#">Why Us</a>
+<a href="#">Insurance</a>
+<a href="#">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>Installed With Precision.<br>Built to Last.</h1>
+<p>Auto glass done to OEM standards — not rushed, not compromised.</p>
+
+<a href="#" class="btn">Get a Free Quote</a>
+<a href="#" class="btn secondary">Book Appointment</a>
+
+<p style="margin-top:20px;font-size:14px;color:#888;">
+Insurance Approved • OEM Materials • Certified Technicians
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>The Details Most Shops Skip.<br><span class="highlight">We Don’t.</span></h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Proper Primer Application</h3>
+<p>Prevents corrosion and ensures a permanent seal.</p>
+</div>
+
+<div class="card">
+<h3>Paint-Safe Removal</h3>
+<p>No scratches. No frame damage. Precision tools only.</p>
+</div>
+
+<div class="card">
+<h3>System Lubrication</h3>
+<p>We optimize your window performance during every repair.</p>
+</div>
+
+<div class="card">
+<h3>Sensor Compatibility</h3>
+<p>Accurate recalibration for modern vehicle systems.</p>
+</div>
+
+<div class="card">
+<h3>UV Protection Options</h3>
+<p>Protect your interior and improve cabin comfort.</p>
+</div>
+
+<div class="card">
+<h3>Acoustic Glass Care</h3>
+<p>Preserve the quiet ride your vehicle was designed for.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Complete Auto Glass Solutions</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Windshield Replacement</h3>
+<p>OEM-grade installation with long-term durability.</p>
+</div>
+
+<div class="card">
+<h3>Rock Chip Repair</h3>
+<p>Fast, precise repairs that prevent spreading.</p>
+</div>
+
+<div class="card">
+<h3>ADAS Calibration</h3>
+<p>Ensure your safety systems perform correctly.</p>
+</div>
+
+<div class="card">
+<h3>Mobile Service</h3>
+<p>We come to you anywhere in Calgary & Airdrie.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Why Drivers Choose Maple Shield</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Feels the Same — Or Better</h3>
+<p>No wind noise. No leaks. Factory-level finish.</p>
+</div>
+
+<div class="card">
+<h3>No Shortcuts</h3>
+<p>We follow OEM procedures — every time.</p>
+</div>
+
+<div class="card">
+<h3>Insurance Handled</h3>
+<p>We deal with your provider so you don’t have to.</p>
+</div>
+
+<div class="card">
+<h3>Built for Calgary</h3>
+<p>Designed to withstand harsh climate conditions.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>We Handle Your Insurance</h2>
+<p>From first call to final install — we take care of everything.</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>1. Call Us</h3>
+<p>We verify your coverage.</p>
+</div>
+
+<div class="card">
+<h3>2. We Handle It</h3>
+<p>We deal with your insurer directly.</p>
+</div>
+
+<div class="card">
+<h3>3. Done Right</h3>
+<p>Precision installation, zero hassle.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>Schedule Your Service</h2>
+
+<form class="form">
+<input type="text" placeholder="Your Name">
+<input type="text" placeholder="Phone Number">
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Vehicle (Year, Make, Model)">
+
+<select>
+<option>Select Service</option>
+<option>Windshield Replacement</option>
+<option>Rock Chip Repair</option>
+<option>ADAS Calibration</option>
+</select>
+
+<textarea placeholder="Describe your issue"></textarea>
+
+<button class="btn">Schedule Service</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>Maple Shield AutoGlass & Windshields</p>
+<p>Calgary & Airdrie, Alberta</p>
+<p>(403) 555-1234</p>
+<p>© 2026 All rights reserved</p>
+</div>
+</footer>
+
+</body>
+</html>
